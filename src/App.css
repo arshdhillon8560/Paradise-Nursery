@@ -1,0 +1,21 @@
+.landing-page .hero-section {
+  background-image: url('https://images.pexels.com/photos/776656/pexels-photo-776656.jpeg?auto=compress&cs=tinysrgb&w=1920');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  position: relative;
+}
+
+.landing-page .hero-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(22, 163, 74, 0.4) 0%, rgba(5, 150, 105, 0.6) 100%);
+  z-index: 1;
+}
+
+@media (max-width: 768px) {
+  .landing-page .hero-section {
+    background-attachment: scroll;
+  }
+}
